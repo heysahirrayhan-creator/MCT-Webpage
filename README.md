@@ -1,19 +1,28 @@
 # MCT Department Information Hub — DIU
-A responsive multi-page student redesign concept for the Multimedia & Creative Technology Department at Daffodil International University.
+
+A premium, responsive multi-page student redesign concept for the Department of Multimedia & Creative Technology at Daffodil International University.
 
 ## Pages
-- `index.html` — Home
-- `academics.html` — Academic exploration areas
-- `events.html` — Events with category filters
-- `news.html` — Department news/editorial concept
-- `resources.html` — Searchable learning resource directory
-- `about.html` — About and contact
+- Home — department overview and programme highlights
+- Academics — B.Sc. programme snapshot, study areas and career paths
+- Labs — official MCT laboratory names and published locations
+- Events — selected archived department events
+- News — selected items from the official MCT news archive
+- Resources — DIU student links and creative technology learning resources
+- About — department overview and official links
 
 ## Features
-Responsive navigation, dark mode, English/Bangla language toggle, event filters, searchable resources, accessible landmarks and labels, reduced-motion support, semantic HTML, CSS and vanilla JavaScript.
+Responsive navigation, persistent dark mode, English/Bangla language mode foundation, event filters, searchable resources, scroll reveal effects, accessible landmarks, keyboard skip link, semantic HTML, reduced-motion support, and mobile layouts.
 
-## Run
-Open `index.html` in a browser or use VS Code Live Server.
+## Run locally
+Open index.html or use VS Code Live Server.
 
-## Content accuracy
-This is a student concept based on the supplied reference screenshot. Event/news cards are illustrative placeholders. Verify and replace program information, event dates, faculty details and contact information with approved DIU content before public use. Images load from Unsplash and need an internet connection.
+## Content and accuracy
+Programme details are based on DIU's published MCT programme page. The official programme listing states a 4-year duration, 147 credits and 12 semesters; published fees and admission requirements may change. Confirm current details with DIU before relying on them.
+Lab names and locations and selected archive news/events are based on official DIU MCT pages. Images are illustrative stock images, not photographs of the actual department facilities.
+This repository is a student redesign concept and is not an official DIU website.
+
+## Official references
+- https://daffodilvarsity.edu.bd/department/mct
+- https://daffodilvarsity.edu.bd/department/mct/program/bsc-in-mct
+- https://www.daffodilvarsity.edu.bd/lab-facilities/mct/professional_development_lab
